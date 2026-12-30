@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "version": "2026.12.30",
+ "generated_at": "2026-12-30T14:34:53+00:00",
+ "venues": 368,
+ "layouts": 384,
+ "confirmed": {
+  "shape": 0,
+  "start_line": 0
+ },
+ "sources": [
+  {
+   "name": "OpenStreetMap",
+   "license": "ODbL-1.0",
+   "attribution": "© OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "files": [
+    "shapes.json",
+    "tracks.trk"
+   ]
+  },
+  {
+   "name": "LapViz.Circuits",
+   "license": "CC-BY-4.0",
+   "attribution": "Circuit data based on LapViz.com, modified — CC BY 4.0",
+   "url": "https://lapviz.com",
+   "version": "2026.12.30",
+   "files": [
+    "venues.json",
+    "tracks.trk"
+   ]
+  },
+  {
+   "name": "国土地理院 全国最新写真（シームレス）",
+   "license": "PDL1.0",
+   "attribution": "国土地理院 全国最新写真（シームレス）を加工して作成",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "files": [
+    "venues.json",
+    "tracks.trk"
+   ]
+  }
+ ],
+ "files": {
+  "venues.json": {
+   "bytes": 212925,
+   "sha256": "d3b06b0c52357b85e571831e77d3078616161b0dbcd8c8c027de0f77c4e4aed0"
+  },
+  "shapes.json": {
+   "bytes": 178027,
+   "sha256": "8ce710d972c0a027a6b473c25e70d7ca111b34c2054501ea43f9f6288a306218"
+  },
+  "tracks.trk": {
+   "bytes": 91684,
+   "sha256": "6758e26309095280fbfc9f0d21e5a91626ca9622d2e082c197a1dbc7fa3351a6"
+  }
+ }
+}
