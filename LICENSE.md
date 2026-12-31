@@ -24,3 +24,7 @@ The `source` field of every line in `venues.json` tells which terms apply. The l
   Lines marked `own:gsi-seamlessphoto` were made by processing 国土地理院 全国最新写真（シームレス）.
 
 The data is provided as is, without warranty.
+
+## Compatibility index
+
+The identifier crosswalk in compat.json follows the LapViz attribution and CC BY 4.0 terms above for LapViz-derived entries. No additional rights in other project materials are granted. This does not change the ODbL terms on OpenStreetMap geometry.

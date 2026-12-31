@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "version": "2026.12.30",
- "generated_at": "2026-12-30T14:34:53+00:00",
- "venues": 368,
- "layouts": 384,
+ "version": "2027.01.01",
+ "generated_at": "2026-12-31T16:45:28+00:00",
+ "venues": 670,
+ "layouts": 686,
  "confirmed": {
   "shape": 0,
   "start_line": 0
@@ -27,7 +27,8 @@
    "version": "2026.12.30",
    "files": [
     "venues.json",
-    "tracks.trk"
+    "tracks.trk",
+    "compat.json"
    ]
   },
   {
@@ -42,17 +43,21 @@
   }
  ],
  "files": {
+  "compat.json": {
+   "bytes": 38071,
+   "sha256": "9ff536161fadab096bc0af52fd0053ff6890baf6a155b64d1a3ea65c78460e21"
+  },
   "venues.json": {
-   "bytes": 212925,
-   "sha256": "d3b06b0c52357b85e571831e77d3078616161b0dbcd8c8c027de0f77c4e4aed0"
+   "bytes": 338036,
+   "sha256": "b1fa85371db2ddd2ce39baf0c1f60f354a158e69b3d0011bef16c478725b05de"
   },
   "shapes.json": {
-   "bytes": 178027,
-   "sha256": "8ce710d972c0a027a6b473c25e70d7ca111b34c2054501ea43f9f6288a306218"
+   "bytes": 1682216,
+   "sha256": "4d8d0866ffbac9d011a1bc326fceee26322d0c6423cd666358856d8f3862f5c8"
   },
   "tracks.trk": {
-   "bytes": 91684,
-   "sha256": "6758e26309095280fbfc9f0d21e5a91626ca9622d2e082c197a1dbc7fa3351a6"
+   "bytes": 314040,
+   "sha256": "9614696fe3df76b3e3dc144b5c5d7ebb5af134e26a424c9d40a3f26fef7416f0"
   }
  }
 }
