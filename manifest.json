@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "version": "2027.01.01",
- "generated_at": "2026-12-31T16:45:28+00:00",
- "venues": 670,
- "layouts": 686,
+ "version": "2027.01.01.01",
+ "generated_at": "2026-12-31T16:51:25+00:00",
+ "venues": 1037,
+ "layouts": 1136,
  "confirmed": {
   "shape": 0,
   "start_line": 0
@@ -40,24 +40,40 @@
     "venues.json",
     "tracks.trk"
    ]
+  },
+  {
+   "name": "Open Racetrack DB",
+   "license": "ODbL-1.0",
+   "attribution": "Open Racetrack DB · © OpenStreetMap contributors · see provenance.json",
+   "url": "https://github.com/markthebault/open-racetrack-db/blob/2ca6e8834c6f3d9d23b9d53f2e56138e970f082b/DATA_LICENSE.md",
+   "files": [
+    "venues.json",
+    "shapes.json",
+    "tracks.trk",
+    "provenance.json"
+   ]
   }
  ],
  "files": {
+  "provenance.json": {
+   "bytes": 199427,
+   "sha256": "fff1c933bf7b4732a26f44316edbad8364a6ff58c5969c968c0c3b9b5398c262"
+  },
   "compat.json": {
    "bytes": 38071,
    "sha256": "9ff536161fadab096bc0af52fd0053ff6890baf6a155b64d1a3ea65c78460e21"
   },
   "venues.json": {
-   "bytes": 338036,
-   "sha256": "b1fa85371db2ddd2ce39baf0c1f60f354a158e69b3d0011bef16c478725b05de"
+   "bytes": 518559,
+   "sha256": "5e448ee1bd927287d51182ec38eb66166ad7e2b8cd7192942c2e4c95e57b5e92"
   },
   "shapes.json": {
-   "bytes": 1682216,
-   "sha256": "4d8d0866ffbac9d011a1bc326fceee26322d0c6423cd666358856d8f3862f5c8"
+   "bytes": 2970220,
+   "sha256": "0a67875ce14c82c5e3a37348ddb9a1caf0068dc983b20151dee2fc1a2cfd338f"
   },
   "tracks.trk": {
-   "bytes": 314040,
-   "sha256": "9614696fe3df76b3e3dc144b5c5d7ebb5af134e26a424c9d40a3f26fef7416f0"
+   "bytes": 513484,
+   "sha256": "5fdf6b50f08470ee1c8d54469f86743e5858288a120449144f862e4ba93effbb"
   }
  }
 }
